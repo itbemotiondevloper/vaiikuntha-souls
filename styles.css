@@ -126,7 +126,7 @@ body {
 
 /* Typography */
 .section-title {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-weight: 500;
   font-size: clamp(2.2rem, 3.8vw, 3.4rem);
   line-height: 1.1;
@@ -220,7 +220,7 @@ body {
 }
 
 .hero-title {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-weight: 500;
   font-size: clamp(2.8rem, 5vw, 4.5rem);
   line-height: 1.05;
@@ -313,7 +313,7 @@ body {
 }
 
 .collection-item h3 {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-size: 1.65rem;
   font-weight: 500;
   color: var(--bg-plum);
@@ -396,7 +396,7 @@ body {
 }
 
 .product-info h3 {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-size: 1.45rem;
   font-weight: 500;
   color: var(--white);
@@ -441,7 +441,7 @@ body {
 }
 
 .lookbook-frame figcaption {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-size: 1.25rem;
   color: var(--bg-plum);
   text-align: center;
@@ -500,7 +500,7 @@ body {
 }
 
 .craft-row span {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-size: 1.25rem;
   color: var(--gold-antique);
 }
@@ -519,7 +519,7 @@ body {
 }
 
 .manifesto-quote {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-size: clamp(1.9rem, 3.4vw, 2.9rem);
   font-weight: 400;
   font-style: italic;
@@ -574,13 +574,13 @@ body {
 }
 
 .journal-num {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-size: 1.6rem;
   color: var(--gold-antique);
 }
 
 .journal-text h3 {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-size: 1.65rem;
   font-weight: 500;
   color: var(--bg-plum);
