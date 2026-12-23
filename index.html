@@ -11,7 +11,7 @@
     href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..600;1,400&family=Poppins:wght@300;400;500&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=17" />
 </head>
 <body>
   <header class="site-header" id="siteHeader">
@@ -26,10 +26,9 @@
     <nav class="site-nav" aria-label="Primary Navigation">
       <a href="#collections" class="nav-link">Collections</a>
       <a href="#products" class="nav-link">Pieces</a>
-      <a href="#bridal" class="nav-link">Bridal</a>
-      <a href="#lookbook" class="nav-link">Lookbook</a>
       <a href="#craft" class="nav-link">The Craft</a>
-      <a href="#appointment" class="nav-link nav-link-accent">Private Salon</a>
+      <a href="#lookbook" class="nav-link">Lookbook</a>
+      <a href="#appointment" class="nav-link nav-link-accent">Visit Us</a>
     </nav>
   </header>
 
@@ -38,11 +37,10 @@
     <section id="hero" class="screen-section hero-section">
       <div class="hero-media">
         <img
-          src="assets/hero-jewelry.jpg"
+          src="assets/hero-banner.jpg"
           alt="Handcrafted 22k gold and uncut polki diamond necklace on ivory silk"
           class="hero-img"
         />
-        <div class="hero-scrim"></div>
       </div>
 
       <div class="hero-content">
@@ -65,37 +63,41 @@
       </a>
     </section>
 
-    <!-- SECTION 2: SIGNATURE COLLECTIONS (Ivory) -->
-    <section id="collections" class="screen-section collections-section">
-      <div class="section-inner">
-        <div class="section-header">
-          <h2 class="section-title">Signature Collections</h2>
+    <!-- SECTION 2: SIGNATURE COLLECTIONS (Ivory, Scroll-Locked Interactive Showcase) -->
+    <section id="collections" class="collections-section">
+      <div class="collections-sticky">
+        <div class="section-inner collections-showcase">
+        <div class="collections-nav">
+          <h2 class="collections-kicker">Signature Collections</h2>
+
+          <button type="button" class="collection-tab active" data-img="assets/bridal-choker.jpg" data-alt="Noor Polki">
+            <span class="tab-num">01</span>
+            <span class="tab-text">
+              <strong>Noor Polki</strong>
+              <small>Uncut diamonds in 22k gold</small>
+            </span>
+          </button>
+
+          <button type="button" class="collection-tab" data-img="assets/collection-heritage.jpg" data-alt="Swarna Heritage">
+            <span class="tab-num">02</span>
+            <span class="tab-text">
+              <strong>Swarna Heritage</strong>
+              <small>Sculpted temple motifs</small>
+            </span>
+          </button>
+
+          <button type="button" class="collection-tab" data-img="assets/bangles-cuff.jpg" data-alt="Aanya Filigree">
+            <span class="tab-num">03</span>
+            <span class="tab-text">
+              <strong>Aanya Filigree</strong>
+              <small>Feather-light beaten gold</small>
+            </span>
+          </button>
         </div>
 
-        <div class="collections-grid">
-          <article class="collection-item">
-            <div class="card-media">
-              <img src="assets/hero-jewelry.jpg" alt="Noor Polki" />
-            </div>
-            <h3>Noor Polki</h3>
-            <p>Uncut diamonds in 22k gold</p>
-          </article>
-
-          <article class="collection-item">
-            <div class="card-media">
-              <img src="assets/collection-heritage.jpg" alt="Swarna Heritage" />
-            </div>
-            <h3>Swarna Heritage</h3>
-            <p>Sculpted temple motifs</p>
-          </article>
-
-          <article class="collection-item">
-            <div class="card-media">
-              <img src="assets/collection-heritage.jpg" alt="Aanya Filigree" />
-            </div>
-            <h3>Aanya Filigree</h3>
-            <p>Feather-light beaten gold</p>
-          </article>
+        <div class="collections-stage">
+          <img id="collectionStageImg" src="assets/bridal-choker.jpg" alt="Noor Polki" />
+        </div>
         </div>
       </div>
     </section>
@@ -180,56 +182,7 @@
       </div>
     </section>
 
-    <!-- SECTION 3: THE BRIDAL EDIT (Deep Plum) -->
-    <section id="bridal" class="screen-section bridal-section section-plum">
-      <div class="split-layout">
-        <div class="split-content">
-          <h2 class="section-title section-title-light">
-            The Bridal<br />
-            <em>Trousseau</em>
-          </h2>
-          <p class="split-lead split-lead-light">
-            Heirloom chokers, rani haars, and chandbalis tailored to your ceremony.
-          </p>
-          <a href="#appointment" class="editorial-link editorial-link-light">
-            Book a Bridal Consultation
-          </a>
-        </div>
-
-        <div class="split-media">
-          <img
-            src="assets/hero-jewelry.jpg"
-            alt="Vaiikuntha Souls Bridal Polki Necklace"
-          />
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 3.5: THE LOOKBOOK (Ivory, Image-Rich Gallery) -->
-    <section id="lookbook" class="screen-section lookbook-section">
-      <div class="section-inner">
-        <div class="section-header">
-          <h2 class="section-title">The Lookbook</h2>
-        </div>
-
-        <div class="lookbook-grid">
-          <figure class="lookbook-frame">
-            <img src="assets/bridal-choker.jpg" alt="Polki & Emerald Bridal Choker" />
-            <figcaption>Royal Polki</figcaption>
-          </figure>
-          <figure class="lookbook-frame">
-            <img src="assets/bangles-cuff.jpg" alt="22K Gold Kundan Bangles" />
-            <figcaption>Handcrafted Kadas</figcaption>
-          </figure>
-          <figure class="lookbook-frame">
-            <img src="assets/hero-jewelry.jpg" alt="Heirloom Gold Necklace" />
-            <figcaption>Timeless Haars</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 4: THE CRAFT (Ivory) -->
+    <!-- SECTION 3: THE CRAFT (Ivory) -->
     <section id="craft" class="screen-section craft-section">
       <div class="split-layout">
         <div class="split-media">
@@ -266,46 +219,128 @@
       </div>
     </section>
 
-    <!-- SECTION 5: THE VAIIKUNTHA PROMISE (Deep Plum, Cardless Manifesto) -->
-    <section id="promise" class="screen-section promise-section section-plum">
-      <div class="manifesto-inner">
-        <blockquote class="manifesto-quote">
-          “Jewellery is not merely worn; it is inherited, remembered, and
-          passed on with quiet grace.”
-        </blockquote>
-        <div class="manifesto-pillars">
-          <span>Certified Provenance</span>
-          <span class="dot-sep"></span>
-          <span>Zero Compromise Gold</span>
-          <span class="dot-sep"></span>
-          <span>Lifetime Exchange</span>
+    <!-- SECTION 4: THE LOOKBOOK (Ivory, Image-Rich Gallery) -->
+    <section id="lookbook" class="screen-section lookbook-section">
+      <div class="section-inner">
+        <div class="section-header">
+          <h2 class="section-title">The Lookbook</h2>
+        </div>
+
+        <div class="lookbook-grid">
+          <figure class="lookbook-frame">
+            <img src="assets/bridal-choker.jpg" alt="Polki & Emerald Bridal Choker" />
+            <figcaption>Royal Polki</figcaption>
+          </figure>
+          <figure class="lookbook-frame">
+            <img src="assets/bangles-cuff.jpg" alt="22K Gold Kundan Bangles" />
+            <figcaption>Handcrafted Kadas</figcaption>
+          </figure>
+          <figure class="lookbook-frame">
+            <img src="assets/hero-jewelry.jpg" alt="Heirloom Gold Necklace" />
+            <figcaption>Timeless Haars</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 6: JOURNAL (Ivory, Cardless Editorial List) -->
-    <section id="journal" class="screen-section journal-section">
-      <div class="section-inner journal-inner">
-        <h2 class="section-title">The Soul Journal</h2>
+    <!-- SECTION 5: THE VAIIKUNTHA STANDARD (Deep Plum, Descriptive Editorial) -->
+    <section id="promise" class="screen-section promise-section section-plum">
+      <div class="section-inner standard-editorial">
+        <div class="standard-header">
+          <h2 class="section-title section-title-light">
+            The Vaiikuntha <em>Standard</em>
+          </h2>
+          <p class="standard-intro">
+            Fine jewellery is a lifelong relationship. Every Vaiikuntha Souls
+            creation is backed by certified purity, ethical sourcing, and
+            transparent craftsmanship—so you can wear and pass down each piece
+            with complete peace of mind.
+          </p>
+        </div>
 
-        <div class="journal-list">
-          <article class="journal-row">
-            <span class="journal-num">01</span>
-            <div class="journal-text">
-              <h3>The Art of Layering Temple Gold</h3>
-              <p>Pairing delicate 22k chokers with heritage haars for handloom silks.</p>
-            </div>
-            <a href="#appointment" class="editorial-link">Speak with a Stylist</a>
-          </article>
+        <div class="standard-grid">
+          <div class="standard-item">
+            <h3>BIS Hallmarked 22K &amp; 18K Gold</h3>
+            <p>
+              Every ornament is hallmarked for purity and accompanied by a clear
+              invoice detailing net gold weight, gemstone weight, and making
+              charges.
+            </p>
+          </div>
 
-          <article class="journal-row">
-            <span class="journal-num">02</span>
-            <div class="journal-text">
-              <h3>Caring for Uncut Polki &amp; Pearls</h3>
-              <p>Preserving natural kundan lustre in muslin-lined heirloom boxes.</p>
+          <div class="standard-item">
+            <h3>Certified Polki &amp; Gemstones</h3>
+            <p>
+              Our uncut polki diamonds, natural emeralds, and pearls are
+              ethically sourced and independently certified for origin and
+              clarity.
+            </p>
+          </div>
+
+          <div class="standard-item">
+            <h3>Small-Batch Karigar Artistry</h3>
+            <p>
+              Each piece is shaped and set by hand over weeks by
+              third-generation artisans preserving traditional jadau and
+              filigree.
+            </p>
+          </div>
+
+          <div class="standard-item">
+            <h3>Lifetime Exchange &amp; Care</h3>
+            <p>
+              Receive full-value gold exchange at prevailing rates, along with
+              complimentary annual polishing and setting inspections.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: THE PROCESS (Ivory, Horizontal Stepped Timeline) -->
+    <section id="process" class="screen-section process-section">
+      <div class="section-inner process-inner">
+        <div class="process-header">
+          <h2 class="section-title">From Sketch to <em>Heirloom</em></h2>
+          <p class="process-sub">Four deliberate stages behind every creation.</p>
+        </div>
+
+        <div class="process-steps">
+          <div class="process-step">
+            <div class="step-top">
+              <span class="step-num">01</span>
+              <span class="step-line"></span>
             </div>
-            <a href="#appointment" class="editorial-link">Book a Care Session</a>
-          </article>
+            <h3>Design &amp; Sketch</h3>
+            <p>Hand-drawn motifs inspired by temple architecture and royal miniatures.</p>
+          </div>
+
+          <div class="process-step">
+            <div class="step-top">
+              <span class="step-num">02</span>
+              <span class="step-line"></span>
+            </div>
+            <h3>22K Gold Forging</h3>
+            <p>Beaten and shaped by master karigars for feather-light comfort.</p>
+          </div>
+
+          <div class="process-step">
+            <div class="step-top">
+              <span class="step-num">03</span>
+              <span class="step-line"></span>
+            </div>
+            <h3>Polki &amp; Jadau Setting</h3>
+            <p>Uncut diamonds and emeralds set in pure 24k kundan foil.</p>
+          </div>
+
+          <div class="process-step">
+            <div class="step-top">
+              <span class="step-num">04</span>
+              <span class="step-line"></span>
+            </div>
+            <h3>Hallmark &amp; Finish</h3>
+            <p>BIS certified, hand-polished, and sealed for lifelong stewardship.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -313,72 +348,124 @@
     <!-- SECTION 7: PRIVATE APPOINTMENT & FOOTER (Deep Plum) -->
     <section id="appointment" class="screen-section appointment-section section-plum">
       <div class="appointment-inner">
-        <div class="appointment-box">
-          <h2 class="section-title section-title-light">
-            Experience Vaiikuntha Souls in Person
-          </h2>
-          <p class="split-lead split-lead-light" style="margin: 0.75rem auto 0;">
-            Reserve a private one-on-one viewing with our jewellery stylists.
-          </p>
+        <div class="salon-grid">
+          <div class="salon-info">
+            <h2 class="section-title section-title-light">
+              Book an <em>Appointment</em>
+            </h2>
+            <p class="salon-desc">
+              Experience Vaiikuntha Souls in person. Reserve a one-on-one
+              consultation with our jewellery stylists for bridal trousseaus,
+              bespoke commissions, or private viewings.
+            </p>
+            <div class="salon-locations">
+              <span>New Delhi</span>
+              <span class="dot-sep"></span>
+              <span>Mumbai</span>
+              <span class="dot-sep"></span>
+              <span>By Appointment</span>
+            </div>
+          </div>
 
           <form class="appointment-form" id="appointmentForm">
-            <div class="form-row">
+            <div class="field-group">
+              <label for="clientName">Full Name</label>
               <input
+                id="clientName"
                 type="text"
                 name="name"
-                placeholder="Your Full Name"
+                placeholder="Enter your name"
                 required
-                aria-label="Your Full Name"
-              />
-              <input
-                type="email"
-                name="email"
-                placeholder="Email Address"
-                required
-                aria-label="Email Address"
               />
             </div>
-            <div class="form-row">
-              <select name="interest" aria-label="Collection Interest">
+
+            <div class="field-row">
+              <div class="field-group">
+                <label for="clientEmail">Email Address</label>
+                <input
+                  id="clientEmail"
+                  type="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+              <div class="field-group">
+                <label for="clientPhone">Phone (Optional)</label>
+                <input
+                  id="clientPhone"
+                  type="tel"
+                  name="phone"
+                  placeholder="+91 98XXX XXXXX"
+                />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="clientInterest">Collection Interest</label>
+              <select id="clientInterest" name="interest">
                 <option value="bridal">Bridal &amp; Polki Trousseau</option>
                 <option value="everyday">Everyday Fine Gold</option>
                 <option value="bespoke">Bespoke Commission</option>
               </select>
-              <button type="submit" class="editorial-submit">Request Viewing →</button>
             </div>
+
+            <button type="submit" class="salon-submit">
+              Request Private Viewing
+            </button>
             <p class="form-status" id="formStatus" aria-live="polite"></p>
           </form>
         </div>
 
         <footer class="site-footer" id="atelier">
-          <div class="footer-brand">
-            <img
-              src="Vaiikuntha_Final_Logo_whitetext.png"
-              alt="Vaiikuntha Souls"
-              class="footer-logo"
-            />
-            <p>Fine Indian Jewellery • Crafted for Eternity</p>
+          <div class="footer-columns">
+            <div class="footer-col-brand">
+              <img
+                src="Vaiikuntha_Final_Logo_whitetext.png"
+                alt="Vaiikuntha Souls"
+                class="footer-logo"
+              />
+              <p class="footer-tagline">
+                Fine Indian heritage jewellery, handcrafted in 22K gold and uncut
+                polki for generations to come.
+              </p>
+            </div>
+
+            <div class="footer-col">
+              <h4>Explore</h4>
+              <a href="#collections">Signature Collections</a>
+              <a href="#products">Featured Pieces</a>
+              <a href="#craft">The Craft</a>
+              <a href="#lookbook">The Lookbook</a>
+              <a href="#process">Our Process</a>
+            </div>
+
+            <div class="footer-col">
+              <h4>Showrooms</h4>
+              <p>New Delhi — Mehrauli</p>
+              <p>Mumbai — Kala Ghoda</p>
+              <p class="footer-hours">Tue – Sun, 11 AM – 7 PM</p>
+            </div>
+
+            <div class="footer-col">
+              <h4>Concierge</h4>
+              <a href="mailto:concierge@vaiikunthasouls.com">concierge@vaiikunthasouls.com</a>
+              <p>+91 11 4000 8200</p>
+              <p>Private Appointments Only</p>
+            </div>
           </div>
 
-          <div class="footer-meta">
-            <div>
-              <span class="meta-label">Flagship Salon</span>
-              <p>By Appointment • New Delhi &amp; Mumbai</p>
-            </div>
-            <div>
-              <span class="meta-label">Concierge</span>
-              <p>concierge@vaiikunthasouls.com</p>
-            </div>
+          <div class="footer-bottom">
+            <p class="copyright">
+              &copy; <span id="year"></span> Vaiikuntha Souls. All rights reserved.
+            </p>
+            <p class="copyright">BIS Hallmarked 22K &amp; 18K Gold</p>
           </div>
-
-          <p class="copyright">
-            &copy; <span id="year"></span> Vaiikuntha Souls. All rights reserved.
-          </p>
         </footer>
       </div>
     </section>
   </main>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>
