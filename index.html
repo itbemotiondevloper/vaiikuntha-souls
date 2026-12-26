@@ -11,7 +11,7 @@
     href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..600;1,400&family=Poppins:wght@300;400;500&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=17" />
+  <link rel="stylesheet" href="styles.css?v=38" />
 </head>
 <body>
   <header class="site-header" id="siteHeader">
@@ -37,7 +37,7 @@
     <section id="hero" class="screen-section hero-section">
       <div class="hero-media">
         <img
-          src="assets/hero-banner.jpg"
+          src="assets/hero-full.jpg"
           alt="Handcrafted 22k gold and uncut polki diamond necklace on ivory silk"
           class="hero-img"
         />
@@ -182,38 +182,34 @@
       </div>
     </section>
 
-    <!-- SECTION 3: THE CRAFT (Ivory) -->
+    <!-- SECTION 3: THE CRAFT (Ivory, Cinematic Spotlight) -->
     <section id="craft" class="screen-section craft-section">
-      <div class="split-layout">
-        <div class="split-media">
-          <img
-            src="assets/collection-heritage.jpg"
-            alt="Master karigar craftsmanship at the Vaiikuntha Souls atelier"
-          />
-        </div>
-
-        <div class="split-content">
+      <div class="section-inner craft-spotlight">
+        <div class="craft-top">
           <h2 class="section-title">
-            Crafted by Hand,<br />
-            <em>Blessed</em> by Tradition
+            Crafted by Hand, <em>Blessed</em> by Tradition
           </h2>
-          <p class="split-lead">
+          <p class="craft-lead">
             Brought to life over weeks by third-generation master karigars.
           </p>
+        </div>
 
-          <div class="craft-list">
-            <div class="craft-row">
-              <span>01</span>
-              <p>BIS Hallmarked 22k &amp; 18k Purity</p>
-            </div>
-            <div class="craft-row">
-              <span>02</span>
-              <p>Made-to-Order Bespoke Sizing</p>
-            </div>
-            <div class="craft-row">
-              <span>03</span>
-              <p>Lifetime Care &amp; Annual Polish</p>
-            </div>
+        <div class="craft-banner">
+          <img src="assets/hero-full.jpg" alt="Handcrafted 22K Gold & Polki Craftsmanship" />
+        </div>
+
+        <div class="craft-bar">
+          <div class="craft-bar-item">
+            <h4>BIS Hallmarked Purity</h4>
+            <p>Stamped 22K &amp; 18K gold with transparent weight.</p>
+          </div>
+          <div class="craft-bar-item">
+            <h4>Bespoke Sizing</h4>
+            <p>Tailored proportions and custom heirloom fit.</p>
+          </div>
+          <div class="craft-bar-item">
+            <h4>Lifetime Care</h4>
+            <p>Complimentary ultrasonic cleaning and annual polish.</p>
           </div>
         </div>
       </div>
@@ -305,7 +301,16 @@
           <p class="process-sub">Four deliberate stages behind every creation.</p>
         </div>
 
-        <div class="process-steps">
+        <div class="process-steps-wrap">
+          <svg class="process-wave-divider" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true">
+            <path
+              d="M0,20 Q150,2 300,20 T600,20 T900,20 T1200,20"
+              fill="none"
+              stroke="rgba(196, 154, 61, 0.5)"
+              stroke-width="1.5"
+            />
+          </svg>
+          <div class="process-steps">
           <div class="process-step">
             <div class="step-top">
               <span class="step-num">01</span>
@@ -341,11 +346,131 @@
             <h3>Hallmark &amp; Finish</h3>
             <p>BIS certified, hand-polished, and sealed for lifelong stewardship.</p>
           </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 7: PRIVATE APPOINTMENT & FOOTER (Deep Plum) -->
+    <!-- SECTION 7: GALLERY (Deep Plum) -->
+    <section id="gallery" class="screen-section gallery-section section-plum">
+      <div class="section-inner">
+        <div class="section-header-left">
+          <h2 class="section-title section-title-light">
+            The <em>Gallery</em>
+          </h2>
+        </div>
+
+        <div class="gallery-mosaic">
+          <div class="gallery-tile gallery-tile-tall">
+            <img src="assets/bridal-choker.jpg" alt="Polki & Emerald Choker" />
+          </div>
+          <div class="gallery-tile">
+            <img src="assets/bangles-cuff.jpg" alt="22K Gold Kundan Bangles" />
+          </div>
+          <div class="gallery-tile">
+            <img src="assets/collection-heritage.jpg" alt="Swarna Heritage Ring & Jhumkas" />
+          </div>
+          <div class="gallery-tile gallery-tile-wide">
+            <img src="assets/hero-full.jpg" alt="Heirloom Polki Necklace" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: TESTIMONIALS (Ivory) -->
+    <section id="testimonials" class="screen-section testimonials-section">
+      <div class="section-inner">
+        <div class="section-header-left">
+          <h2 class="section-title">Client <em>Stories</em></h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-item">
+            <p class="testimonial-quote">
+              “My bridal polki choker felt effortless to wear for twelve hours
+              straight—and every guest asked where it was crafted.”
+            </p>
+            <footer class="testimonial-author">
+              <strong>Ananya Sharma</strong>
+              <span>New Delhi • Bridal Trousseau</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-item">
+            <p class="testimonial-quote">
+              “The transparency in gold weight and certification gave our family
+              complete confidence. Truly heirloom quality.”
+            </p>
+            <footer class="testimonial-author">
+              <strong>Meera Deshmukh</strong>
+              <span>Mumbai • Noor Polki</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-item">
+            <p class="testimonial-quote">
+              “They resized my grandmother’s antique kadas without disturbing a
+              single kundan setting. Rare craftsmanship.”
+            </p>
+            <footer class="testimonial-author">
+              <strong>Kavita Rao</strong>
+              <span>Bengaluru • Bespoke Care</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9: FAQ (Pure White) -->
+    <section id="faq" class="screen-section faq-section">
+      <div class="section-inner faq-layout">
+        <div class="faq-intro">
+          <h2 class="section-title">
+            Frequently <em>Asked</em>
+          </h2>
+          <p class="faq-sub">
+            Everything you need to know about purity, bespoke orders, and care.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Is all Vaiikuntha Souls gold BIS hallmarked?</summary>
+            <p>
+              Yes. Every 22K and 18K gold piece is BIS Hallmarked and accompanied
+              by a transparent invoice detailing net gold weight and stone
+              weight.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do you offer custom sizing and bridal consultations?</summary>
+            <p>
+              Yes. We offer one-on-one showroom appointments in New Delhi and
+              Mumbai, as well as made-to-order sizing for bridal trousseaus.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Are your polki diamonds and gemstones certified?</summary>
+            <p>
+              Every uncut polki, diamond, and natural emerald is ethically
+              sourced and independently lab-certified for origin and quality.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What does lifetime care include?</summary>
+            <p>
+              Complimentary annual ultrasonic cleaning, polishing, prong
+              inspections, and 100% value gold exchange at prevailing rates.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 10: PRIVATE APPOINTMENT & FOOTER (Deep Plum) -->
     <section id="appointment" class="screen-section appointment-section section-plum">
       <div class="appointment-inner">
         <div class="salon-grid">
@@ -459,6 +584,10 @@
             <p class="copyright">
               &copy; <span id="year"></span> Vaiikuntha Souls. All rights reserved.
             </p>
+            <div style="display: flex; gap: 1.5rem;">
+              <a href="privacy.html" class="copyright" style="text-decoration: none;">Privacy Policy</a>
+              <a href="copyright.html" class="copyright" style="text-decoration: none;">Copyright</a>
+            </div>
             <p class="copyright">BIS Hallmarked 22K &amp; 18K Gold</p>
           </div>
         </footer>
@@ -466,6 +595,6 @@
     </section>
   </main>
 
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>

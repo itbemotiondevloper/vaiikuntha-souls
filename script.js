@@ -53,7 +53,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (collectionTabs.length && stageImg) {
     collectionTabs.forEach((tab, idx) => {
-      tab.addEventListener('mouseenter', () => activateTab(idx));
       tab.addEventListener('click', () => activateTab(idx));
     });
   }
